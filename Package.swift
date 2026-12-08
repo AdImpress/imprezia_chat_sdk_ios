@@ -13,8 +13,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "ImpreziaChatSDK",
-            url: "https://github.com/adimpress/imprezia_chat_sdk_ios/releases/download/v0.1.3/ImpreziaChatSDK.xcframework.zip",
-            checksum: "64ecf2dc73c3666109e0739ba761567ba1406f19fbbb39ac1f51832037724ffe"
+            url: "https://github.com/adimpress/imprezia_chat_sdk_ios/releases/download/v0.1.4/ImpreziaChatSDK.xcframework.zip",
+            checksum: "bb694c0d3bb05dbe16d1b2ecd1998b5ed3ecc8166b485ae29f1d5b89ab10c779"
         ),
         .target(
             name: "ImpreziaChatSDKDependencies",
